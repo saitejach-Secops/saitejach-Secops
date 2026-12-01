@@ -1,6 +1,6 @@
 # Hi, I'm Sai Teja Ch
 
-I'm looking for an entry-level CyberSecurity roles. I'm based in Hyderabad, I can join immediately, and I'm happy to work 24/7 rotational shifts.
+I'm looking for an entry-level CyberSecurity roles. I'm based in Bengaluru, I can join immediately, and I'm happy to work 24/7 rotational shifts.
 
 I have an MSc in Computer Networks and Systems Security and about 22 months of hands-on experience across two cybersecurity analyst internships. Most of that time was in Microsoft Sentinel and Defender for Endpoint, working with alerts, investigations and KQL.
 
